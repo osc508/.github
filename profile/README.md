@@ -43,11 +43,6 @@ Another purpose is to help clarify the value proposition of OSC 508 for the deve
 - [Atuin](https://github.com/osc508/atuin/pull/1)
 - [Kitty](https://github.com/osc508/kitty/pull/1)
 
-## Libraries
-
-- [Rust](https://github.com/osc508/rust)
-- [Go](https://github.com/osc508/go)
-
 ## Governance
 
 The [OSC 508 spec repo](https://github.com/osc508/spec) has discussions enabled. Take a look at the [open discussions](https://github.com/osc508/spec/discussions), and [create a new one](https://github.com/osc508/spec/discussions/new/choose) if you have something new to bring up.
